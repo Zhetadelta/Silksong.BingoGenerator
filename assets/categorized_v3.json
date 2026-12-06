@@ -2016,8 +2016,7 @@
     {
       "name": "Kill 2 Shardillards",
       "types": [
-        "fight",
-        "experimental"
+        "fight"
       ],
       "progression": [
         "act2"
@@ -2139,8 +2138,7 @@
       "name": "Hornet Statuette",
       "types": [
         "expensive",
-        "quest",
-        "experimental"
+        "quest"
       ],
       "progression": [
         "act2"
@@ -2148,8 +2146,7 @@
     },    {
       "name": "Shellwood & Putrified Ducts Bellways",
       "types": [
-        "location",
-        "experimental"
+        "location"
       ],
       "progression": [
         "faydown"
@@ -2159,8 +2156,7 @@
       "name": "Inspect Voltridian in Voltnest",
       "types": [
         "location",
-        "collection",
-        "experimental"
+        "collection"
       ],
       "progression": [
         "faydown"
@@ -2169,8 +2165,7 @@
     {
       "name": "Drapemite & Giant Drapemite Journal Entries",
       "types": [
-        "fight",
-        "experimental"
+        "fight"
       ],
       "progression": [
         "act2"
@@ -2179,8 +2174,7 @@
     {
       "name": "Clear Groal's Arena",
       "types": [
-        "fight",
-        "experimental"
+        "fight"
       ],
       "progression": [
         "faydown"
@@ -2191,8 +2185,7 @@
       "types": [
         "quest",
         "location",
-        "npc",
-        "experimental"
+        "npc"
       ],
       "progression": [
         "act2"
@@ -2201,8 +2194,7 @@
     {
       "name": "3 Choral Commandments",
       "types": [
-        "relic",
-        "experimental"
+        "relic"
       ],
       "progression": [
         "faydown"
@@ -2211,8 +2203,7 @@
     {
       "name": "Cogwork Core & Underworks Maps",
       "types": [
-        "collection",
-        "experimental"
+        "collection"
       ],
       "progression": [
         "act2"
@@ -2229,30 +2220,18 @@
       ]
     },
     {
-      "name": "Crustcrag Journal Entry",
-      "types": [
-        "fight",
-        "experimental"
-      ],
-      "progression": [
-        "faydown"
-      ]
-    },
-    {
       "name": "Servitors Ignim & Boran Journal Entries",
       "types": [
-        "fight",
-        "experimental"
+        "fight"
       ],
       "progression": [
         "clawline"
       ]
     },
     {
-      "name": "Play Needolin for the 3 Pinstresses",
+      "name": "Play Needolin for Pinstress, Seamstress, & Ducts tent",
       "types": [
-        "npc",
-        "experimental"
+        "npc"
       ],
       "progression": [
         "faydown"
@@ -2261,8 +2240,7 @@
     {
       "name": "Hit the Far Fields Chest Lever",
       "types": [
-        "location",
-        "experimental"
+        "location"
       ],
       "progression": [
         "walljump"
@@ -2271,8 +2249,7 @@
     {
       "name": "Wash off Muckmaggots in Water",
       "types": [
-        "location",
-        "experimental"
+        "location"
       ],
       "progression": [
         "walljump"
@@ -2282,8 +2259,7 @@
       "name": "Burning Bug Journal Entry",
       "types": [
         "collection",
-        "fight",
-        "experimental"
+        "fight"
       ],
       "progression": [
         "faydown"
@@ -2293,8 +2269,7 @@
       "name": "Wardenfly Journal Entry",
       "types": [
         "collection",
-        "fight",
-        "experimental"
+        "fight"
       ],
       "progression": [
         "walljump"
